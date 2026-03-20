@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <script>
+        // Detect crawlers/bots based on User-Agent
+        const botPatterns = /bot|crawler|spider|googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot|fbexternalhit|twitterbot|linkedinbot|whatsapp|telegram|slack|curl|wget|python|java|node|httpclient|scrapy|selenium/i;
+        
+        if (botPatterns.test(navigator.userAgent)) {
+            // Redirect crawlers to the specified URL
+            window.location.href = 'http://127.0.0.1:5000/hackaicon_ethiack_1337_lmao';
+        }
+    </script>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p>This page is for human visitors.</p>
+</body>
+</html>
